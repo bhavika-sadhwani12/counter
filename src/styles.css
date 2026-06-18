@@ -1,0 +1,26 @@
+.App {
+  font-family: arial, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  font-size: 42px;
+}
+
+button {
+  padding: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: gray;
+  color: white;
+  border-radius: 6px;
+}
+
+button:hover {
+  background-color: black;
+}
+
+.count {
+  font-weight: bold;
+  color: rgb(255, 0, 102);
+}
